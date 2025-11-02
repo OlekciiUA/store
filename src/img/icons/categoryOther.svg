@@ -1,0 +1,26 @@
+<svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g clip-path="url(#clip0)">
+    <!-- Уменьшенная коробка -->
+    <path d="M18 34 L28 40 L38 34 V44 L28 50 L18 44 V34 Z" stroke="#666" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M28 50 V40" stroke="#666" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M18 34 L28 40 L38 34" stroke="#666" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Крышки -->
+    <path d="M18 34 L13 29 L23 22 L28 25 L18 34 Z" stroke="#666" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M38 34 L43 29 L33 22 L28 25 L38 34 Z" stroke="#666" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Звезда -->
+    <path d="M28 2 L31 10 H40 L33.5 16 L36 25 L28 19.5 L20 25 L22.5 16 L16 10 H25 L28 2 Z"
+          stroke="black" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Три точки -->
+    <circle cx="22" cy="53" r="1.2" fill="black"/>
+    <circle cx="28" cy="53" r="1.2" fill="black"/>
+    <circle cx="34" cy="53" r="1.2" fill="black"/>
+  </g>
+  <defs>
+    <clipPath id="clip0">
+      <rect width="56" height="56" fill="white"/>
+    </clipPath>
+  </defs>
+</svg>

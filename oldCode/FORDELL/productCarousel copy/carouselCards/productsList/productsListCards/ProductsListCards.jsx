@@ -1,0 +1,27 @@
+import "./ProductsListCards.scss";
+import { useClonedItems } from "../../../../../../hooks/useClonedItems";
+import AddToCarousel from "../../../../addToCarousel/AddToCarousel";
+import { useMemo } from "react";
+
+const ProductsListCards = ({ productForCarousel = [] }) => {
+
+
+    const mainItems = useMemo(() => {
+        return productForCarousel.map((elem) => ({
+            id: elem.id,
+            discountPercentage: elem.discountPercentage,
+            thumbnail: elem.thumbnail,
+            title: elem.title,
+        }));
+    }, [productForCarousel]);
+
+    const items = useClonedItems(mainItems, 6);
+    const mainItemsLength = mainItems.length;
+    return (
+        <>
+            {items.length > 0 && <AddToCarousel items={items} mainItemsLength={mainItemsLength} mainItems={mainItems} numberOfItemsInOffsetDiv={7}/>}
+        </>
+    );
+};
+
+export default ProductsListCards;

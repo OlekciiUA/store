@@ -1,0 +1,47 @@
+.title__About {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+
+    .selected__H3 {
+        border: 1px solid rgba(0, 0, 0, 0.445);
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.445);
+        padding: 15px 10px;
+        cursor: pointer;
+        border-radius: 5px;
+        transition: 0.3s;
+        margin-bottom: 2px;
+        font-size: 20px;
+    }
+
+    .selected {
+        height: 3px;
+        width: 100%;
+    }
+}
+
+.table__Review {
+    text-align: start;
+
+    .comment__User {
+        max-height: 75px;
+        align-items: start;
+    }
+
+    th {
+        text-align: start;
+        background: rgba(0, 0, 0, 0.151);
+        align-content: start;
+    }
+
+    th,
+    td {
+        border: 1px solid rgba(0, 0, 0, 0.5);
+        padding: 3px 5px;
+        line-height: 24px
+    }
+
+    td {
+        width: 100%;
+    }
+}

@@ -1,0 +1,49 @@
+.header {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.3);
+
+    .navigate {
+        display: flex;
+        justify-content: space-between;
+        margin: 40px auto 16px auto;
+    }
+
+    .navigate__Links {
+        display: flex;
+        gap: 40px;
+
+    }
+
+    .nav {
+        transition: 0.5s;
+        cursor: pointer;
+    }
+
+    .nav:hover {
+        text-decoration: underline;
+    }
+
+    .nav__Links {
+        display: flex;
+    }
+
+    .under__Line {
+        font-weight: 600;
+        line-height: 171%;
+        text-decoration: underline;
+        text-decoration-skip-ink: none;
+        text-align: center;
+        padding-left: 8px;
+    }
+
+    .link__Sale {
+        color: #fafafa;
+        font-size: 14px;
+        line-height: 150%;
+    }
+
+}
+
+.header__Discount {
+    background: #000;
+    padding: 16px 0;
+}

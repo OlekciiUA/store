@@ -1,0 +1,39 @@
+.main__Payment__Options {
+    margin-top: 40px;
+
+    .title__Payment__Options {
+        box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 10px;
+        padding: 15px 10px;
+        border-radius: 5px;
+        font-size: 20px;
+    }
+
+    .payment__ConfirmUser__Options {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        padding: 25px 0;
+
+        h3{
+            margin: 15px;
+        }
+
+        >div {
+            flex: 1;
+            border-radius: 4px;
+            padding: 10px;
+            align-content: start;
+        }
+    }
+
+    .payment__ConfirmUser__Btn {
+        display: flex;
+        justify-content: space-around;
+    }
+
+    // .checkbox__Confirm__User {
+    //     margin: 15px 0;
+    //     display: flex;
+    //     gap: 15px;
+    // }
+}

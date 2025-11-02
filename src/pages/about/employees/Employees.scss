@@ -1,0 +1,40 @@
+.photo__Employees {
+    background: #f5f5f5;
+    padding-top: 38px;
+    margin-bottom: 32px;
+}
+
+.employees {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin: {
+        top: 140px;
+        bottom: 40px;
+    }
+}
+
+.cart__Employees {
+    width: 100%;
+}
+
+.employees__Content {
+    text-align: start;
+
+    h3 {
+        font-weight: 500;
+        font-size: 32px;
+    }
+
+    .description__Employees{
+        margin: {
+            top: 8px;
+            bottom: 16px;
+        }
+    }
+    
+    .link__Social__Employees{
+        display: flex;
+        gap: 16px;
+    }
+}

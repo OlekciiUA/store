@@ -1,0 +1,59 @@
+.main__Cart__Coupon {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 140px;
+     align-items: flex-start;
+
+    .cart__Coupon,
+    .cart__Total {
+        width: 45%;
+    }
+
+    .cart__Coupon {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        text-align: center;
+
+        // .cart__Coupon__Input{
+        //     height: 100%;
+
+        //     input{
+        //         height: 100%;
+        //     }
+        // }
+
+        button {
+            margin: 0;
+        }
+    }
+
+    .cart__Total {
+        border: 1.50px solid #00000081;
+        border-radius: 4px;
+        text-align: start;
+        padding: 32px 24px 48px;
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.233);
+
+        .card__Btn {
+            width: 100%;
+            justify-content: center;
+
+            button {
+                margin: 0;
+            }
+        }
+
+        >div {
+            display: flex;
+            justify-content: space-between;
+            padding: 16px 0;
+
+        }
+
+        .cart__Total__Price {
+            border-bottom: 2px solid hsla(0, 0%, 0%, 0.4);
+        }
+
+    }
+}

@@ -1,0 +1,37 @@
+.slider-container {
+  position: relative;
+  width: 960px;
+  overflow: hidden;
+  margin: 20px auto;
+}
+
+.slider-track {
+  display: flex;
+}
+
+.slide {
+  flex: 0 0 auto;
+  width: 300px;
+  margin-right: 20px;
+}
+
+.slide img {
+  width: 100%;
+  border-radius: 8px;
+  display: block;
+}
+
+.btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.5);
+  border: none;
+  color: white;
+  font-size: 24px;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+.btn.left { left: 10px; }
+.btn.right { right: 10px; }

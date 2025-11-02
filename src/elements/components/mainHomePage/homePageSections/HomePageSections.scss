@@ -1,0 +1,30 @@
+.lazy__Section {
+  opacity: 0;
+  transform: translateX(100px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+  margin: 50px 0;
+}
+
+.lazy__Section.left {
+  transform: translateX(-100px);
+}
+
+.lazy__Section.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.home__Section {
+  >section {
+    .main__Section__Container {
+      background-color: rgba(0, 0, 0, 0.159);
+      padding: 15px ;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.233);
+    } 
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+  
+}

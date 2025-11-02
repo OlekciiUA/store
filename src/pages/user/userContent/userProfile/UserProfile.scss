@@ -1,0 +1,17 @@
+.about__My__Data{
+    margin-bottom: 25px;
+}
+
+.about__My__Data>div {
+    display: flex;
+    justify-content: space-between;
+
+    div {
+        width: 100%;
+    }
+
+    p {
+        opacity: 0.5;
+    }
+
+}

@@ -1,0 +1,28 @@
+.carousel__Indicators {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+  gap: 8px;
+  align-items: center;
+
+  padding: 5px;
+  height: 25px;
+
+  margin: 15px 0;
+
+
+  .carousel__Indicator {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #ccc;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    &.active {
+      width: 15px;
+      height: 15px;
+      background-color: #333;
+    }
+  }
+}

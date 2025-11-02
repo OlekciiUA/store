@@ -1,0 +1,53 @@
+.menu__Tags {
+    background-color: rgba(0, 0, 0, 0.446);
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.727);
+    position: absolute;
+    width: 100%;
+
+    .tags {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+        padding: 15px;
+
+        .tag__Btn {
+            display: flex;
+            gap: 5px;
+            border-radius: 4px;
+            box-shadow: 0 0 5px black;
+            padding: 10px;
+            cursor: pointer;
+            transition: 0.5s;
+            background-color: rgba(144, 238, 144, 0.552);
+            white-space: nowrap;
+
+            >p {
+                word-wrap: normal;
+            }
+        }
+
+        .tag__Btn:has(input:checked) {
+            background: rgba(255, 204, 1, 0.745)
+        }
+
+        .tag__Btn:hover {
+            background-color: rgba(255, 255, 0, 0.47);
+        }
+
+    }
+
+
+    .btn__Filters {
+        display: flex;
+        gap: 15px;
+        justify-content: end;
+        padding: 15px;
+
+        >button {
+            margin: 0;
+            padding: 5px 10px;
+        }
+    }
+}

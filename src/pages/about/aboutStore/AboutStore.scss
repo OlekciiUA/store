@@ -1,0 +1,23 @@
+.about__Store {
+    max-width: 40%;
+    text-align: start;
+
+    h2 {
+        font-weight: 600;
+        font-size: 54px;
+        line-height: 119%;
+        letter-spacing: 0.06em;
+    }
+
+    p {
+        margin-top: 24px;
+        line-height: 162%;
+    }
+}
+
+.bg {
+    background-image: url(../../../../src/img/about/bg/bgImage.jpg);
+    background-position: right;
+    background-repeat: no-repeat;
+    height: 610px;
+}

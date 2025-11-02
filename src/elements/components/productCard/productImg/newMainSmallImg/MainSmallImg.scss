@@ -1,0 +1,29 @@
+.small__Img {
+    position: relative;
+    display: flex;
+    overflow: hidden;
+    padding: 0 5px;
+
+    .img__Container {
+        padding: 5px 7.5px;
+        cursor: pointer;
+        flex: 0 0 auto;
+    }
+
+    .carousel__Img {
+        border: 2px solid transparent;
+        border-radius: 6px;
+        transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        box-shadow: 0 0 6px rgba(4, 4, 4, 0.5);
+        background: #f5f5f5;
+        box-sizing: border-box;
+    }
+
+    .carousel__Img.active {
+        background: none;
+        border-color: green;
+        box-shadow: 0 0 6px rgba(0, 128, 0, 0.5);
+    }
+
+
+}

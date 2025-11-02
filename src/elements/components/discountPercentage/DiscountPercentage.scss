@@ -1,0 +1,12 @@
+.discount{
+    display: flex;
+    gap: 2px;
+    .price{
+        opacity: 0.5;
+        text-decoration: line-through;
+    }
+
+    .discount__Of__Product{
+        color: #db4444;
+    }
+}

@@ -1,0 +1,72 @@
+.welcome__User {
+    text-align: end;
+    margin: 80px 0;
+}
+
+.user__Data {
+    display: flex;
+    width: 100%;
+    gap: 20px;
+}
+
+.color__Red {
+    color: #db4444;
+}
+
+.user__Data__Content {
+    width: 80%;
+    box-shadow: 0 1px 13px 0 rgba(0, 0, 0, 0.05);
+
+    .user__Class__Card {
+        margin: 15px;
+        justify-content: space-around;
+        display: flex;
+        flex-wrap: wrap;
+        row-gap: 30px;
+
+        .data {
+            opacity: 0.5;
+        }
+
+        h4 {
+            font-weight: 500;
+            line-height: 150%;
+        }
+    }
+
+    .user__Class__Card>div {
+        min-width: 30%;
+        box-shadow: 0 1px 13px 0 rgba(0, 0, 0, 0.05);
+    }
+
+    .btn__Edit {
+        border: 1px solid #ff6649;
+        background: rgba(0, 148, 182, .02);
+        color: #000;
+    }
+
+    .btn__Edit,
+    .btn__Delete {
+        margin: 10px 0;
+        padding: 5px 10px;
+        font-size: 14px;
+    }
+
+    .btn__Delete {
+        border: 1px solid #0094b6;
+        background: rgba(255, 102, 73, .5);
+        color: #000;
+    }
+
+    .btn__Delete:hover,
+    .btn__Edit:hover {
+        background-color: rgb(96, 236, 96);
+    }
+
+    .user__Card {
+        width: 30%;
+        margin: 15px 0;
+        font-weight: bolder;
+    }
+
+}

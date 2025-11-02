@@ -1,0 +1,40 @@
+.nav__Main__Ul {
+
+    .nav__Grouped__Category__Name {
+        background: #f5f5f5;
+
+        .nav__Div__Grouped__Category__Name>div>p {
+            cursor: pointer;
+            text-align: start;
+            padding: 10px 25px;
+            width: 100%;
+            white-space: nowrap;
+
+            >a {
+                font-size: 20px;
+            }
+        }
+
+        .nav__Div__Grouped__Category__Name {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+    }
+
+    .nav__Grouped__Category__Name:hover {
+        box-shadow: 0 0 15px rgba(255, 204, 1, 0.745);
+        background-color: #e07575;
+    }
+
+    .nav__Img__Arrow {
+        width: 15px;
+        height: 15px;
+        cursor: pointer;
+        transition: transform 0.3s ease;
+    }
+
+    .nav__Category__Name {
+        cursor: pointer;
+    }
+}

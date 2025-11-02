@@ -1,0 +1,26 @@
+.colorOfProduct{
+    border-radius: 50%;
+
+    
+}
+
+.mainSize{
+        text-align: start;
+        h3{
+            margin: 10px 0;
+            font-weight: bold;
+        }
+        .size{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+
+            div{
+                padding: 10px;
+                border: 1px solid rgba(0, 0, 0, 0.4);
+                box-shadow: 0 0 5px black;
+                border-radius: 5px;
+                cursor: pointer;
+            }
+        }
+    }

@@ -1,0 +1,16 @@
+.service__Card{
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+
+.title{
+    margin: {
+        top: 24px;
+        bottom: 8px;
+    }
+}
+
+.description__Service{
+    font-size: 14px;
+}

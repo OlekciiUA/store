@@ -1,0 +1,15 @@
+.arrow__Up__Page {
+    cursor: pointer;
+    border-radius: 50%;
+    box-shadow: 0 0 10px black;
+    padding: 5px;
+
+    >img {
+        width: 50px;
+        height: 50px;
+    }
+}
+
+.arrow__Up__Page:hover {
+    opacity: 1;
+}

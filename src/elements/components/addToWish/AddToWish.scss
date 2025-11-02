@@ -1,0 +1,26 @@
+.add__To__Wish__List {
+    border: 1px solid rgba(0, 0, 0, 0.5);
+    box-shadow: 0 0 5px #000000;
+    border-radius: 4px;
+    padding: 10px;
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.add__To__Wish__List:hover {
+    box-shadow: 0 0 15px #00000075;
+    text-decoration: underline;
+    background: #e07575;
+    color: #000;
+}
+
+
+.add__To__Wish__List img {
+    width: 24px;
+    height: 24px;
+    transition: filter 0.3s ease;
+}
+
+.add__To__Wish__List:hover img {
+    filter: brightness(0) invert(1); 
+}

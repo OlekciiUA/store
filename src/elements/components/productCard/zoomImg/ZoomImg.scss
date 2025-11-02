@@ -1,0 +1,30 @@
+.zoom__Img {
+    position: absolute;
+    top: 0;
+    left: 100%;
+    z-index: 5;
+    height: 100%;
+    overflow: hidden;
+    background-color: rgba(0, 0, 0, 0.384);
+    border-radius: 5px;
+    box-shadow: 0 0 5px;
+    margin-left: 50px;
+}
+
+.show__zoom__Img {
+    opacity: 1;
+}
+
+.hide__Zoom__Img {
+    opacity: 0;
+}
+
+.photo__With__Zoom {
+    width: 250%;
+
+
+    img {
+        display: block;
+        width: 100%;
+    }
+}

@@ -1,0 +1,33 @@
+.cart {
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    padding: 12px 20px;
+    white-space: nowrap;
+}
+
+
+
+.add__To__Cart {
+    background-color: black;
+    color: white;
+    padding: 8px 0;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid red;
+    width: 90%;
+    box-shadow: 0 0 5px red;
+    border-radius: 5px;
+
+}
+
+.add__To__Cart:hover {
+    border: 1px solid green;
+    background-color: #e07575;
+    border: 1px solid black;
+    box-shadow: 0 0 5px black;
+}

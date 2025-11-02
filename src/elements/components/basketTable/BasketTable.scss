@@ -1,0 +1,69 @@
+.basket__Table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 40px;
+    margin-top: 80px;
+    text-align: start;
+
+    
+
+    thead.basket__Table__Head {
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.233);
+        border-radius: 4px;
+
+        .basket__Table__Head__Th {
+            padding: 24px 40px;
+            font-size: 16px;
+            font-weight: bold;
+            text-align: start;
+        }
+    }
+
+    tbody.basket__Table__Body {
+
+        tr {
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.233);
+            border-radius: 4px;
+            background: #fff;
+        }
+
+        td {
+            padding: 24px 40px;
+            vertical-align: middle;
+        }
+
+        .basket__Table__Body__Td__Title {
+
+            display: flex;
+            align-items: center;
+            gap: 16px;
+
+            .basket__Table__Body__Div__Img {
+                position: relative;
+            }
+
+            p {
+                font-weight: bolder;
+            }
+
+            div {
+                width: 30%;
+
+                .basket__Table__Body__Td__Img__Product {
+                    width: 100%;
+                    height: auto;
+                    object-fit: contain;
+                    border-radius: 4px;
+                }
+            }
+
+
+
+            p {
+                flex: 1;
+                font-size: 16px;
+                color: #333;
+            }
+        }
+    }
+}

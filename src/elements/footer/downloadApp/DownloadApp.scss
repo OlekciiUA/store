@@ -1,0 +1,21 @@
+.download__Discount {
+    opacity: 0.7;
+    font-size: 12px;
+    line-height: 150%;
+    color: #fafafa;
+}
+.links__App{
+    display: flex;
+    margin:{
+        top: 8px;
+        bottom: 24px;
+    };
+    div{
+        padding-right: 8px;
+    }
+}
+
+.social__Links{
+    display: flex;
+    justify-content: space-between;
+}

@@ -1,0 +1,26 @@
+[
+    {
+        "id": "1",
+        "img": "./homePageImg/electronic.svg"
+    },
+    {
+        "id": "2",
+        "img": "./homePageImg/food.svg"
+    },
+    {
+        "id": "3",
+        "img": "./homePageImg/homeDecor.svg"
+    },
+    {
+        "id": "4",
+        "img": "./homePageImg/iphoneDiscount.svg"
+    },
+    {
+        "id": "5",
+        "img": "./homePageImg/ReadyForFall.svg"
+    },
+    {
+        "id": "6",
+        "img": "./homePageImg/watches.svg"
+    }
+]

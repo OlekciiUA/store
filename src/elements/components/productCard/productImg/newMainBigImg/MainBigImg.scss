@@ -1,0 +1,21 @@
+.big__Img__Product {
+    display: flex;
+    width: 100%;
+    position: relative;
+    background: #f5f5f5;
+    margin-bottom: 30px;
+}
+
+.position__Arrow__Left {
+    top: 50%;
+    left: 1%;
+    position: absolute;
+    z-index: 50;
+}
+
+.position__Arrow__Right {
+    top: 50%;
+    right: 1%;
+    position: absolute;
+    z-index: 50;
+}

@@ -1,0 +1,10 @@
+.main__Photo__Of__Product {
+    width: 100%;
+    position: relative;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.397);
+    border-radius: 4px;
+
+    .photo__Of__Product {
+        overflow: hidden;
+    }
+}

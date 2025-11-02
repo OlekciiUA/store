@@ -1,0 +1,38 @@
+ .main__Card__Carousel {
+     display: flex;
+     flex-direction: column;
+     height: 100%;
+     align-content: start;
+
+
+     .main__Data__Product {
+         display: flex;
+         flex-direction: column;
+         justify-content: space-between;
+         flex: 1;
+
+         .rating__Carousel__Cards {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+             margin: 15px;
+             text-align: center;
+             opacity: 0.5;
+         }
+
+         .main__Price {
+             display: flex;
+             justify-content: space-around;
+
+             .price {
+                 text-decoration: line-through;
+                 opacity: 0.5;
+             }
+
+             .discount {
+                 color: red;
+             }
+         }
+
+     }
+ }

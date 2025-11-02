@@ -1,0 +1,42 @@
+.form {
+    box-shadow: 0 1px 13px 0 rgba(0, 0, 0, 0.05);
+    padding: 40px 32px 0 ;
+
+
+    .textarea,
+    .textarea>div {
+        width: 100%;
+
+        margin: {
+            left: 0;
+            right: 0;
+        }
+    }
+
+    .contact__input {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .contact__input span {
+        color: red;
+        opacity: 0.5;
+    }
+
+    .contact__input>div {
+        width: 30%;
+    }
+
+    .contact__input>div {
+        margin: {
+            left: 0;
+            right: 0;
+        }
+    }
+
+    .btn__Contact {
+        text-align: end;
+        margin: 35px 0;
+    }
+}

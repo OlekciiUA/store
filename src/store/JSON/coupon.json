@@ -1,0 +1,1052 @@
+[
+    {
+        "id": "001",
+        "email": "nora.mills@x.dummyjson.com",
+        "code": "CODE001001",
+        "discount": "27%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "002",
+        "email": "ethan.fletcher@x.dummyjson.com",
+        "code": "CODE002002",
+        "discount": "20%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "003",
+        "email": "emma.miller@x.dummyjson.com",
+        "code": "CODE003003",
+        "discount": "33%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "004",
+        "email": "ryan.graham@x.dummyjson.com",
+        "code": "CODE004004",
+        "discount": "18%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "005",
+        "email": "charlotte.davis@x.dummyjson.com",
+        "code": "CODE005005",
+        "discount": "29%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "006",
+        "email": "henry.hill@x.dummyjson.com",
+        "code": "CODE006006",
+        "discount": "21%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "007",
+        "email": "jackson.evans@x.dummyjson.com",
+        "code": "CODE007007",
+        "discount": "32%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "008",
+        "email": "addison.wright@x.dummyjson.com",
+        "code": "CODE008008",
+        "discount": "25%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "009",
+        "email": "hazel.gardner@x.dummyjson.com",
+        "code": "CODE009009",
+        "discount": "14%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "010",
+        "email": "lucas.allen@x.dummyjson.com",
+        "code": "CODE010010",
+        "discount": "19%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "011",
+        "email": "ethan.thompson@x.dummyjson.com",
+        "code": "CODE011011",
+        "discount": "31%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "012",
+        "email": "leah.henderson@x.dummyjson.com",
+        "code": "CODE012012",
+        "discount": "22%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "013",
+        "email": "logan.torres@x.dummyjson.com",
+        "code": "CODE013013",
+        "discount": "34%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "014",
+        "email": "michael.williams@x.dummyjson.com",
+        "code": "CODE014014",
+        "discount": "16%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "015",
+        "email": "harper.king@x.dummyjson.com",
+        "code": "CODE015015",
+        "discount": "26%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "016",
+        "email": "noah.lewis@x.dummyjson.com",
+        "code": "CODE016016",
+        "discount": "23%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "017",
+        "email": "brayden.hill@x.dummyjson.com",
+        "code": "CODE017017",
+        "discount": "30%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "018",
+        "email": "bella.gonzalez@x.dummyjson.com",
+        "code": "CODE018018",
+        "discount": "12%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "019",
+        "email": "isabella.anderson@x.dummyjson.com",
+        "code": "CODE019019",
+        "discount": "24%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "020",
+        "email": "nicholas.bailey@x.dummyjson.com",
+        "code": "CODE020020",
+        "discount": "19%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "021",
+        "email": "aaliyah.hanson@x.dummyjson.com",
+        "code": "CODE021021",
+        "discount": "35%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "022",
+        "email": "henry.turner@x.dummyjson.com",
+        "code": "CODE022022",
+        "discount": "27%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "023",
+        "email": "avery.perez@x.dummyjson.com",
+        "code": "CODE023023",
+        "discount": "33%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "024",
+        "email": "madeline.simpson@x.dummyjson.com",
+        "code": "CODE024024",
+        "discount": "29%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "025",
+        "email": "mila.hernandez@x.dummyjson.com",
+        "code": "CODE025025",
+        "discount": "21%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "026",
+        "email": "gabriel.bailey@x.dummyjson.com",
+        "code": "CODE026026",
+        "discount": "28%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "027",
+        "email": "stella.morris@x.dummyjson.com",
+        "code": "CODE027027",
+        "discount": "15%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "028",
+        "email": "daniel.cook@x.dummyjson.com",
+        "code": "CODE028028",
+        "discount": "30%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "029",
+        "email": "mia.miller@x.dummyjson.com",
+        "code": "CODE029029",
+        "discount": "18%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "030",
+        "email": "luna.russell@x.dummyjson.com",
+        "code": "CODE030030",
+        "discount": "32%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "031",
+        "email": "oscar.powers@x.dummyjson.com",
+        "code": "CODE031031",
+        "discount": "19%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "032",
+        "email": "william.gonzalez@x.dummyjson.com",
+        "code": "CODE032032",
+        "discount": "20%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "033",
+        "email": "layla.sullivan@x.dummyjson.com",
+        "code": "CODE033033",
+        "discount": "34%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "034",
+        "email": "carter.baker@x.dummyjson.com",
+        "code": "CODE034034",
+        "discount": "22%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "035",
+        "email": "eleanor.collins@x.dummyjson.com",
+        "code": "CODE035035",
+        "discount": "16%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "036",
+        "email": "liam.garcia@x.dummyjson.com",
+        "code": "CODE036036",
+        "discount": "25%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "037",
+        "email": "ava.taylor@x.dummyjson.com",
+        "code": "CODE037037",
+        "discount": "19%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "038",
+        "email": "elijah.hill@x.dummyjson.com",
+        "code": "CODE038038",
+        "discount": "26%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "039",
+        "email": "stella.hughes@x.dummyjson.com",
+        "code": "CODE039039",
+        "discount": "15%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "040",
+        "email": "grayson.coleman@x.dummyjson.com",
+        "code": "CODE040040",
+        "discount": "31%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "041",
+        "email": "emily.johnson@x.dummyjson.com",
+        "code": "CODE041041",
+        "discount": "35%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "042",
+        "email": "sophia.brown@x.dummyjson.com",
+        "code": "CODE042042",
+        "discount": "13%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "043",
+        "email": "dylan.wells@x.dummyjson.com",
+        "code": "CODE043043",
+        "discount": "27%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "044",
+        "email": "caleb.perkins@x.dummyjson.com",
+        "code": "CODE044044",
+        "discount": "14%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "045",
+        "email": "nicholas.edwards@x.dummyjson.com",
+        "code": "CODE045045",
+        "discount": "18%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "046",
+        "email": "harper.garcia@x.dummyjson.com",
+        "code": "CODE046046",
+        "discount": "30%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "047",
+        "email": "alexander.hernandez@x.dummyjson.com",
+        "code": "CODE047047",
+        "discount": "25%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "048",
+        "email": "jacob.cooper@x.dummyjson.com",
+        "code": "CODE048048",
+        "discount": "19%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "049",
+        "email": "aubrey.gutierrez@x.dummyjson.com",
+        "code": "CODE049049",
+        "discount": "29%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "050",
+        "email": "henry.adams@x.dummyjson.com",
+        "code": "CODE050050",
+        "discount": "24%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "051",
+        "email": "grace.perry@x.dummyjson.com",
+        "code": "CODE051051",
+        "discount": "23%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "052",
+        "email": "hannah.robinson@x.dummyjson.com",
+        "code": "CODE052052",
+        "discount": "30%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "053",
+        "email": "mia.rodriguez@x.dummyjson.com",
+        "code": "CODE053053",
+        "discount": "16%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "054",
+        "email": "jack.ward@x.dummyjson.com",
+        "code": "CODE054054",
+        "discount": "32%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "055",
+        "email": "lucas.gordon@x.dummyjson.com",
+        "code": "CODE055055",
+        "discount": "20%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "056",
+        "email": "zoe.nicholson@x.dummyjson.com",
+        "code": "CODE056056",
+        "discount": "26%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "057",
+        "email": "caleb.nelson@x.dummyjson.com",
+        "code": "CODE057057",
+        "discount": "15%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "058",
+        "email": "jackson.morales@x.dummyjson.com",
+        "code": "CODE058058",
+        "discount": "33%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "059",
+        "email": "victoria.mcdonald@x.dummyjson.com",
+        "code": "CODE059059",
+        "discount": "22%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "060",
+        "email": "cameron.burke@x.dummyjson.com",
+        "code": "CODE060060",
+        "discount": "27%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "061",
+        "email": "michael.johnson@x.dummyjson.com",
+        "code": "CODE061061",
+        "discount": "14%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "062",
+        "email": "logan.lee@x.dummyjson.com",
+        "code": "CODE062062",
+        "discount": "35%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "063",
+        "email": "samantha.martinez@x.dummyjson.com",
+        "code": "CODE063063",
+        "discount": "18%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "064",
+        "email": "madison.collins@x.dummyjson.com",
+        "code": "CODE064064",
+        "discount": "21%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "065",
+        "email": "evelyn.sanchez@x.dummyjson.com",
+        "code": "CODE065065",
+        "discount": "30%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "066",
+        "email": "gavin.stanley@x.dummyjson.com",
+        "code": "CODE066066",
+        "discount": "12%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "067",
+        "email": "aurora.barnes@x.dummyjson.com",
+        "code": "CODE067067",
+        "discount": "28%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "068",
+        "email": "sofia.mitchell@x.dummyjson.com",
+        "code": "CODE068068",
+        "discount": "25%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "069",
+        "email": "mateo.nguyen@x.dummyjson.com",
+        "code": "CODE069069",
+        "discount": "31%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "070",
+        "email": "nolan.gonzalez@x.dummyjson.com",
+        "code": "CODE070070",
+        "discount": "17%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "071",
+        "email": "olivia.wilson@x.dummyjson.com",
+        "code": "CODE071071",
+        "discount": "29%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "072",
+        "email": "aaliyah.martinez@x.dummyjson.com",
+        "code": "CODE072072",
+        "discount": "20%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "073",
+        "email": "leo.rivera@x.dummyjson.com",
+        "code": "CODE073073",
+        "discount": "32%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "074",
+        "email": "carter.rivera@x.dummyjson.com",
+        "code": "CODE074074",
+        "discount": "24%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "075",
+        "email": "mason.wright@x.dummyjson.com",
+        "code": "CODE075075",
+        "discount": "27%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "076",
+        "email": "aria.roberts@x.dummyjson.com",
+        "code": "CODE076076",
+        "discount": "19%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "077",
+        "email": "henry.adams@x.dummyjson.com",
+        "code": "CODE077077",
+        "discount": "30%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "078",
+        "email": "ethan.martinez@x.dummyjson.com",
+        "code": "CODE078078",
+        "discount": "22%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "079",
+        "email": "chloe.morales@x.dummyjson.com",
+        "code": "CODE079079",
+        "discount": "14%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "080",
+        "email": "austin.hudson@x.dummyjson.com",
+        "code": "CODE080080",
+        "discount": "25%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "081",
+        "email": "ella.adams@x.dummyjson.com",
+        "code": "CODE081081",
+        "discount": "18%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "082",
+        "email": "william.lopez@x.dummyjson.com",
+        "code": "CODE082082",
+        "discount": "33%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "083",
+        "email": "natalie.harris@x.dummyjson.com",
+        "code": "CODE083083",
+        "discount": "19%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "084",
+        "email": "jonathan.pierce@x.dummyjson.com",
+        "code": "CODE084084",
+        "discount": "35%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "085",
+        "email": "madison.stewart@x.dummyjson.com",
+        "code": "CODE085085",
+        "discount": "16%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "086",
+        "email": "charlotte.lopez@x.dummyjson.com",
+        "code": "CODE086086",
+        "discount": "28%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "087",
+        "email": "penelope.harper@x.dummyjson.com",
+        "code": "CODE087087",
+        "discount": "26%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "088",
+        "email": "eli.bennett@x.dummyjson.com",
+        "code": "CODE088088",
+        "discount": "23%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "089",
+        "email": "emma.wilson@x.dummyjson.com",
+        "code": "CODE089089",
+        "discount": "13%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "090",
+        "email": "lucas.gray@x.dummyjson.com",
+        "code": "CODE090090",
+        "discount": "31%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "091",
+        "email": "evelyn.walker@x.dummyjson.com",
+        "code": "CODE091091",
+        "discount": "15%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "092",
+        "email": "mason.parker@x.dummyjson.com",
+        "code": "CODE092092",
+        "discount": "17%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "093",
+        "email": "nathan.dixon@x.dummyjson.com",
+        "code": "CODE093093",
+        "discount": "34%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "094",
+        "email": "avery.carter@x.dummyjson.com",
+        "code": "CODE094094",
+        "discount": "28%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "095",
+        "email": "elijah.stewart@x.dummyjson.com",
+        "code": "CODE095095",
+        "discount": "25%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "096",
+        "email": "brandon.collins@x.dummyjson.com",
+        "code": "CODE096096",
+        "discount": "29%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "097",
+        "email": "gabriel.hayes@x.dummyjson.com",
+        "code": "CODE097097",
+        "discount": "24%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "098",
+        "email": "ruby.andrews@x.dummyjson.com",
+        "code": "CODE098098",
+        "discount": "20%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "099",
+        "email": "hazel.evans@x.dummyjson.com",
+        "code": "CODE099099",
+        "discount": "19%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "100",
+        "email": "jackson.morales@x.dummyjson.com",
+        "code": "CODE100100",
+        "discount": "32%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "101",
+        "email": "isabella.jackson@x.dummyjson.com",
+        "code": "CODE101101",
+        "discount": "21%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "102",
+        "email": "james.garcia@x.dummyjson.com",
+        "code": "CODE102102",
+        "discount": "33%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "103",
+        "email": "avery.barnes@x.dummyjson.com",
+        "code": "CODE103103",
+        "discount": "28%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "104",
+        "email": "leah.hughes@x.dummyjson.com",
+        "code": "CODE104104",
+        "discount": "17%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "105",
+        "email": "harper.turner@x.dummyjson.com",
+        "code": "CODE105105",
+        "discount": "24%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "106",
+        "email": "gabriel.mitchell@x.dummyjson.com",
+        "code": "CODE106106",
+        "discount": "14%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "107",
+        "email": "olivia.anderson@x.dummyjson.com",
+        "code": "CODE107107",
+        "discount": "19%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "108",
+        "email": "ella.cook@x.dummyjson.com",
+        "code": "CODE108108",
+        "discount": "32%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "109",
+        "email": "zachary.lee@x.dummyjson.com",
+        "code": "CODE109109",
+        "discount": "18%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "110",
+        "email": "liam.smith@x.dummyjson.com",
+        "code": "CODE110110",
+        "discount": "25%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "111",
+        "email": "penelope.king@x.dummyjson.com",
+        "code": "CODE111111",
+        "discount": "31%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "112",
+        "email": "logan.lawson@x.dummyjson.com",
+        "code": "CODE112112",
+        "discount": "27%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "113",
+        "email": "lucas.ramirez@x.dummyjson.com",
+        "code": "CODE113113",
+        "discount": "23%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "114",
+        "email": "grace.green@x.dummyjson.com",
+        "code": "CODE114114",
+        "discount": "29%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "115",
+        "email": "ryan.graham@x.dummyjson.com",
+        "code": "CODE115115",
+        "discount": "20%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "116",
+        "email": "elena.long@x.dummyjson.com",
+        "code": "CODE116116",
+        "discount": "34%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "117",
+        "email": "avery.scott@x.dummyjson.com",
+        "code": "CODE117117",
+        "discount": "13%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "118",
+        "email": "nora.russell@x.dummyjson.com",
+        "code": "CODE118118",
+        "discount": "35%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "119",
+        "email": "natalie.price@x.dummyjson.com",
+        "code": "CODE119119",
+        "discount": "19%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "120",
+        "email": "adrian.flores@x.dummyjson.com",
+        "code": "CODE120120",
+        "discount": "22%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "121",
+        "email": "eli.ward@x.dummyjson.com",
+        "code": "CODE121121",
+        "discount": "26%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "122",
+        "email": "evan.wright@x.dummyjson.com",
+        "code": "CODE122122",
+        "discount": "16%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "123",
+        "email": "emily.brown@x.dummyjson.com",
+        "code": "CODE123123",
+        "discount": "33%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "124",
+        "email": "nova.cooper@x.dummyjson.com",
+        "code": "CODE124124",
+        "discount": "20%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "125",
+        "email": "hannah.howard@x.dummyjson.com",
+        "code": "CODE125125",
+        "discount": "24%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "126",
+        "email": "gabriel.adams@x.dummyjson.com",
+        "code": "CODE126126",
+        "discount": "18%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "127",
+        "email": "avery.perez@x.dummyjson.com",
+        "code": "CODE127127",
+        "discount": "31%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "128",
+        "email": "henry.turner@x.dummyjson.com",
+        "code": "CODE128128",
+        "discount": "29%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "129",
+        "email": "bella.grant@x.dummyjson.com",
+        "code": "CODE129129",
+        "discount": "27%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "130",
+        "email": "alexander.jones@x.dummyjson.com",
+        "code": "CODE130130",
+        "discount": "25%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "131",
+        "email": "luna.perez@x.dummyjson.com",
+        "code": "CODE131131",
+        "discount": "17%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "132",
+        "email": "aria.flores@x.dummyjson.com",
+        "code": "CODE132132",
+        "discount": "23%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "133",
+        "email": "connor.baker@x.dummyjson.com",
+        "code": "CODE133133",
+        "discount": "21%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "134",
+        "email": "grayson.coleman@x.dummyjson.com",
+        "code": "CODE134134",
+        "discount": "30%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "135",
+        "email": "nolan.bryant@x.dummyjson.com",
+        "code": "CODE135135",
+        "discount": "15%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "136",
+        "email": "ariana.ross@x.dummyjson.com",
+        "code": "CODE136136",
+        "discount": "19%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "137",
+        "email": "savannah.gomez@x.dummyjson.com",
+        "code": "CODE137137",
+        "discount": "28%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "138",
+        "email": "eleanor.tyler@x.dummyjson.com",
+        "code": "CODE138138",
+        "discount": "13%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "139",
+        "email": "jackson.morales@x.dummyjson.com",
+        "code": "CODE139139",
+        "discount": "22%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "140",
+        "email": "ethan.williams@x.dummyjson.com",
+        "code": "CODE140140",
+        "discount": "34%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "141",
+        "email": "mason.pearson@x.dummyjson.com",
+        "code": "CODE141141",
+        "discount": "27%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "142",
+        "email": "lucas.gray@x.dummyjson.com",
+        "code": "CODE142142",
+        "discount": "24%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "143",
+        "email": "aubrey.garcia@x.dummyjson.com",
+        "code": "CODE143143",
+        "discount": "30%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "144",
+        "email": "liam.gonzalez@x.dummyjson.com",
+        "code": "CODE144144",
+        "discount": "16%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "145",
+        "email": "jace.smith@x.dummyjson.com",
+        "code": "CODE145145",
+        "discount": "25%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "146",
+        "email": "lucas.morris@x.dummyjson.com",
+        "code": "CODE146146",
+        "discount": "31%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "147",
+        "email": "stella.morris@x.dummyjson.com",
+        "code": "CODE147147",
+        "discount": "18%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "148",
+        "email": "claire.foster@x.dummyjson.com",
+        "code": "CODE148148",
+        "discount": "26%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "149",
+        "email": "wyatt.perry@x.dummyjson.com",
+        "code": "CODE149149",
+        "discount": "20%",
+        "date": "2025-10-20"
+    },
+    {
+        "id": "150",
+        "email": "stella.hughes@x.dummyjson.com",
+        "code": "CODE150150",
+        "discount": "29%",
+        "date": "2025-10-20"
+    }
+]

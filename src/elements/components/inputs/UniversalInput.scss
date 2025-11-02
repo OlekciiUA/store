@@ -1,0 +1,68 @@
+.universal__Input__Wrapper {
+    position: relative;
+    margin-bottom: 40px;
+    max-width: 45%;
+
+    .MuiTextField-root {
+        width: 100%;
+    }
+
+    input {
+        font-size: 16px;
+        padding: 10px 14px;
+        color: #333;
+    }
+
+    label {
+        font-weight: 500;
+        color: #444;
+    }
+
+    .MuiOutlinedInput-root {
+        transition: all 0.2s ease;
+
+        &:hover fieldset {
+            border-color: #2196f3;
+        }
+
+        &.Mui-focused fieldset {
+            border-color: #1976d2;
+            box-shadow: 0 0 0 2px rgba(25, 118, 210, 0.2);
+        }
+
+        &.Mui-error fieldset {
+            border-color: #d32f2f;
+        }
+    }
+
+    .MuiInputAdornment-root {
+        color: #666;
+        transition: color 0.2s ease;
+
+        &:hover {
+            color: #1976d2;
+        }
+    }
+
+    .universal__Input__Error {
+        color: #d32f2f;
+        font-size: 0.75rem;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        opacity: 0;
+        transition: opacity 0.2s ease;
+        pointer-events: none;
+        line-height: 1.2em;
+
+        &.visible {
+            opacity: 1;
+        }
+    }
+
+    .universal__Input__Pagination {
+        display: flex;
+        justify-content: center;
+        margin-top: 10px;
+    }
+}

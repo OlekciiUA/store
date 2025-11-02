@@ -1,0 +1,28 @@
+.user__Link {
+    max-width: 200px;
+    text-align: start;
+
+    li {
+        margin-left: 35px;
+        opacity: 0.5;
+    }
+
+    li:not(:last-child) {
+        margin-bottom: 8px;
+    }
+
+    ul>a {
+        margin-bottom: 16px;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 150%;
+    }
+
+    ul:not(:first-child) {
+        margin-top: 24px;
+    }
+    li>a{
+        opacity: 0.5;
+        cursor: pointer;
+    }
+}

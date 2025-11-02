@@ -1,0 +1,57 @@
+.title{
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+}
+
+.product__Rating {
+     cursor: pointer;
+ }
+
+ .rating {
+     display: flex;
+     justify-content: start;
+     gap: 10px;
+ }
+
+ .reviews,
+ .stock,
+ .articular {
+     opacity: 0.6;
+     font-family: "Poppins", sans-serif;
+     font-weight: 400;
+     font-size: 14px;
+     line-height: 150%;
+ }
+
+ .qr__Code{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    img{
+        width: 50px;
+    }
+ }
+
+ .stock {
+     display: flex;
+
+     gap: 5px;
+
+     .reviews {
+         color: #000;
+     }
+
+     .colorIn {
+         color: #0f6;
+     }
+
+     .colorNon {
+         color: red;
+     }
+
+     .colorLow {
+         color: #ffa500;
+     }
+
+ }

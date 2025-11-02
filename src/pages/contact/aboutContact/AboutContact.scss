@@ -1,0 +1,57 @@
+ .about__Container {
+     box-shadow: 0 1px 13px 0 rgba(0, 0, 0, 0.05);
+     max-width: 330px;
+     align-content: start;
+
+     padding: {
+         top: 40px;
+         left: 35px;
+         right: 35px;
+        //  bottom: 51px;
+     }
+ }
+
+ .about {
+     margin: 0;
+     text-align: start;
+
+ }
+
+ .call {
+     display: flex;
+     align-items: center;
+ }
+
+ .about__Contact {
+     display: flex;
+     gap: 5px;
+ }
+
+ .about__Contact:not(:last-child) {
+     margin-bottom: 16px;
+ }
+
+ .about__Contact:not(:first-child) {
+     margin-top: 16px;
+ }
+
+ .container__contact:not(:last-child) {
+     border-bottom: 1px solid rgba(0, 0, 0, 0.5);
+     margin-bottom: 32px;
+ }
+
+ .svg {
+     margin-right: 16px;
+ }
+
+ .link__About {
+     margin: {
+         top: 24px;
+     }
+
+     p,
+     a {
+         font-size: 14px;
+         line-height: 150%;
+     }
+ }

@@ -1,0 +1,28 @@
+.main__Div__Carousel__Img {
+    width: 100%;
+    padding: 0 5px;
+
+    .div__Carousel__Img {
+        display: flex;
+        width: 100%;
+        align-items: center;
+
+        .main__Div__Carousel__Children {
+            overflow: hidden;
+            flex: 1;
+            margin: 0 5px;
+        }
+
+        // .position__Arrow__left {
+        //     top: 50%;
+        //     left: 3%;
+        //     position: absolute
+        // }
+
+        // .position__Arrow__Right {
+        //     top: 50%;
+        //     right: 3%;
+        //     position: absolute
+        // }
+    }
+}

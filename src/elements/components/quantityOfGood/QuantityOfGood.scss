@@ -1,0 +1,47 @@
+.quantity {
+    display: flex;
+    border-radius: 4px;
+
+    .div__Btn__Quantity {
+        padding: 10px 15px;
+        transform: 0.5s;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.6);
+        border-top: 1px solid rgba(0, 0, 0, 0.6);
+        cursor: pointer;
+        font-size: 18px;
+    }
+
+    .div__Btn__Quantity__End {
+        cursor: default;
+        background: lightgray;
+        color: gray;
+    }
+
+    >div:first-child {
+        border-radius: 4px 0 0 4px;
+        border-left: 1px solid rgba(0, 0, 0, 0.6);
+
+    }
+
+    >div:last-child {
+        border-radius: 0 4px 4px 0;
+        border-right: 1px solid rgba(0, 0, 0, 0.6);
+    }
+
+    .div__Btn__Quantity:hover {
+        background-color: #db4444;
+        color: #fafafa;
+    }
+
+    .div__Btn__Quantity__End:hover {
+        background-color: lightgray;
+        color: gray;
+    }
+
+    .input__Quantity {
+        text-align: center;
+        max-width: 100px;
+        background: none;
+        border: 1px solid rgba(0, 0, 0, 0.6);
+    }
+}

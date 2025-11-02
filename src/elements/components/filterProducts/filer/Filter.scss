@@ -1,0 +1,53 @@
+// .filter__Products {
+//     position: relative;
+
+//     .menu {
+//         position: absolute;
+//         padding-top: 35px;
+//         top: 0;
+//         width: 1000px;
+//     }
+
+//     .menu__Hidden {
+//         position: absolute;
+//         visibility: hidden;
+//         opacity: 0;
+//         transform: translateY(-100%);
+//         transition: visibility 0s, opacity 0.3s, transform 0.3s;
+//     }
+
+//     .menu__Visible {
+//         visibility: visible;
+//         opacity: 1;
+//         transform: translateY(0);
+//         transition: visibility 0s, opacity 0.3s, transform 0.3s;
+//         z-index: 50;
+//     }
+
+// }
+
+// .products {
+//     width: 80%;
+//     align-content: start;
+// }
+
+.filter__Products {
+    position: relative;
+    cursor: pointer;
+    display: inline-block;
+}
+
+// .menu__Visible {
+//     display: block;
+// }
+
+// .menu__Hidden {
+//     display: none;
+// }
+
+.menu__Visible,
+.menu__Hidden {
+    position: absolute;
+    inset: 0;
+    z-index: 40;
+}

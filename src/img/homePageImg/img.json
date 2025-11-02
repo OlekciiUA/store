@@ -1,0 +1,26 @@
+[
+    {
+        "id": "1",
+        "img": "../../../src/img/homePageImg/electronic.svg"
+    },
+    {
+        "id": "2",
+        "img": "../../../src/img/homePageImg/food.svg"
+    },
+    {
+        "id": "3",
+        "img": "../../../src/img/homePageImg/homeDecor.svg"
+    },
+    {
+        "id": "4",
+        "img": "../../../src/img/homePageImg/iphoneDiscount.svg"
+    },
+    {
+        "id": "5",
+        "img": "../../../src/img/homePageImg/ReadyForFall.svg"
+    },
+    {
+        "id": "6",
+        "img": "../../../src/img/homePageImg/watches.svg"
+    }
+]

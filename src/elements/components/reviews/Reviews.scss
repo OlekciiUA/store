@@ -1,0 +1,17 @@
+    .review {
+        font-family: "Poppins", sans-serif;
+        display: flex;
+        margin: 15px;
+        border: 1px solid;
+
+        .table {
+            flex-grow: 1;
+        }
+
+        .photo__User {
+            .photo {
+                height: 150px;
+            }
+        }
+
+    }

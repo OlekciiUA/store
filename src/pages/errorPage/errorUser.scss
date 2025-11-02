@@ -1,0 +1,22 @@
+.error {
+    margin: 140px auto;
+}
+
+.error__Title {
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    font-size: 110px;
+    line-height: 105%;
+    letter-spacing: 0.03em;
+}
+
+.error__Text {
+    margin: {
+        top: 40px;
+        bottom: 80px;
+    }
+}
+
+.btn__Error{
+    margin: 0;
+}

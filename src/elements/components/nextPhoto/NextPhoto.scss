@@ -1,0 +1,16 @@
+.arrow__Main {
+    opacity: 0.4;
+    background-color: rgba(0, 0, 0, 0.384);
+    transition: 0.3s;
+    cursor: pointer;
+    z-index: 50;
+
+    img{
+        height: 100%;
+        width: 100%;
+    }
+}
+
+.arrow__Main:hover {
+    opacity: 0.7;
+}

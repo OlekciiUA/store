@@ -1,0 +1,53 @@
+.footer {
+
+    .footer__Links {
+        display: flex;
+        // flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: start;
+        column-gap: 80px;
+
+        
+
+        padding: {
+            top: 80px;
+            bottom: 60px;
+        }
+
+        text-align: left;
+
+  
+
+        .footer__Info div {
+            margin: 16px 0;
+        }
+
+        h3 {
+            margin-bottom: 24px;
+            font-weight: 500;
+            font-size: 20px;
+            line-height: 140%;
+        }
+    }
+
+    .small__Info {
+        padding: {
+            top: 16px;
+            bottom: 24px
+        }
+
+        ;
+        font-family: "Poppins",
+        sans-serif;
+        opacity: 0.6;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-top: 1px solid hsla(0, 0%, 100%, 0.4);
+    }
+
+}
+
+.info__Svg {
+    display: flex;
+}
